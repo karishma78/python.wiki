@@ -16,7 +16,10 @@ In this ICP we are going to discuss about the installation of required packages 
 * this is how we set and run the programs, we have run three programs,they are adding two numbers and deleting a two characters from a string and reversing it and then replacing a string with another string.
 
 ## **IMAGES**:
-
+![](https://github.com/karishma78/python/blob/master/scripts/outputs/part1%20output.JPG)
+![](https://github.com/karishma78/python/blob/master/scripts/outputs/part2%20output.JPG)
+![](https://github.com/karishma78/python/blob/master/scripts/outputs/part3%20output.JPG)
+![](https://github.com/karishma78/python/blob/master/scripts/outputs/part4%20output.JPG)
 
 
 
