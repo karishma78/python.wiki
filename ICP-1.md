@@ -29,7 +29,8 @@ in this ICp we learned how to setup the pycharm and run the python codes.
 
 **TEAM MEMBERS:**        **GIT LINK**
 
-karishma yallanki
+karishma yallanki         https://github.com/karishma78/python
+
 Sarath Manikonda      
 
 **Youtube Link:** http://youtu.be/PLL9GCP8BFI?hd=1
