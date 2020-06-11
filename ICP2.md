@@ -15,7 +15,7 @@ In this ICP we are going to practice loops,lists,tuples,sets,files in python,so 
 * In this ICP we did three assignments they are,one using lists,one using strings and another using loops and functions and other is using files.
 i will explain how we did each assignment,before that i am going to say how we should set up the environment,to run these tasks.
 * open pycharm,which installation we discussed in last ICP,now create a new project in your pycharm and set the project interpreter for that,now create a new file in it and write the code.
-* 1. the first task is to create a list and the user has to select the number of students and then the program should ask the user to enter values in pounds and finally it has to convert values in the form of kilograms. the below image will explain the code and output of this task.
+* 1.the first task is to create a list and the user has to select the number of students and then the program should ask the user to enter values in pounds and finally it has to convert values in the form of kilograms. the below image will explain the code and output of this task.
 
 * 2.second task is to create a function which will ask user to enter a string print the alternative letter of given sentence starting from first letter.you can see the program and output in below image.
 
