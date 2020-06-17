@@ -15,11 +15,15 @@ later that create the instances of the classes and run them.
 finally the task is to create a function which counts number of employees and also add their salaries sum.
 the code and output for this task or given below.
 
-![](https://github.com/karishma78/python/blob/master/ICP3/Screenshot%20(131).png)
+![](https://github.com/karishma78/python/blob/master/ICP3/Screenshot%20(132).png)
+
+
+
 
 * second task is web scraping using beautifulsoup package.in this we will extract data that we needed from the website that we needed. the data extracted and code to do that is in below images.
 
-![](https://github.com/karishma78/python/blob/master/ICP3/Screenshot%20(132).png)
+![](https://github.com/karishma78/python/blob/master/ICP3/Screenshot%20(131).png)
+
 
 * third task is to create an array and modify it using the numpy package in python.the code and results for creating an array and arranging it in a matrix form and making all the maximum values of a row to 0 are in following images.
 
