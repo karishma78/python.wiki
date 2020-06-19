@@ -19,7 +19,6 @@ iii)Now find the correlation between those two colunms using .corr function
 
 iv) As the correlation is positive, we should keep this feature
 
-![](https://github.com/SarikaReddyKota/Python/blob/master/ICP4/outputs/correlation.PNG)
 
 ![](https://github.com/karishma78/python/blob/master/icp4/Screenshot%20(138).png)
 
@@ -45,8 +44,6 @@ vi)  Found predictions using X_Test data.
 vii) Evaluated the model by finding the accuracy score for the test data.
 
 viii)Got the classification report for the test and predicated data.
-
-![](https://github.com/SarikaReddyKota/Python/blob/master/ICP4/outputs/nabasemethod.PNG)
 
 ![](https://github.com/karishma78/python/blob/master/icp4/Screenshot%20(136).png)
 
