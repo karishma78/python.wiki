@@ -80,7 +80,7 @@ viii)Got the classification report for the test and predicated data.
 
 I learned how the machine learning alogorithms are used to train the models and how the models predict the data based on the data that we have trained.
 
-**YouLink:**
+**YouTubeLink:**
 
 
 
