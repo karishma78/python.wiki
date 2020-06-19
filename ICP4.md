@@ -81,6 +81,6 @@ viii)Got the classification report for the test and predicated data.
 I learned how the machine learning alogorithms are used to train the models and how the models predict the data based on the data that we have trained.after performing all these algorithms i learned that we should keep the correlation feature and according to my result the gaussian has the good accuracy but it varies from different data sets.
 
 **YouTubeLink:**
-
+http://youtu.be/hD0h4X1UPeI?hd=1
 
 
