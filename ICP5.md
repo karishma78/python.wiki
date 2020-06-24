@@ -4,7 +4,7 @@
 
 In this ICP i learned about Linear and multiple and regressions.
 
-**## S/W REQUIRED:**
+## **S/W REQUIRED:**
 * Python idle
 * Github
 
