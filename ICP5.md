@@ -27,6 +27,6 @@ you can see the code and outputs in the following images.
 
 so these are the linear regression tasks we did in the todays icp,i learned the disadvantages and advantages if overliers and how to find them.
 
-Youtube link:
+Youtube link:http://youtu.be/dju5dEgECgo?hd=1
 
 
