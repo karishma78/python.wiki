@@ -20,5 +20,5 @@ In this ICP we learned KMeans alogorithm and PCA,feature scaling etc.
 
 * so finally by doing this ICP by using KMeans and PCA and after feature scaling i obeseved that the difference between the cluster instances decreases by applying the PCA and Kmeans and scaling methods continously.
 
-**Youtube Link:**
+**Youtube Link:** http://youtu.be/CG7n4m1vELM?hd=1
 
