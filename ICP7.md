@@ -17,7 +17,7 @@
 * second task is to scrape a website using beautifulsoup and saving that data into a text file called input.txt which will be used as input in the next task,you can see the code and output down below.
 ![](https://github.com/karishma78/python/blob/master/icp7/Screenshot%20(148).png)
 
-*  third task is to perform tokenization,stemming,trigram,bigram and Lstemming etc,. on the data that scraped in the earlier task.
+*  third task is to perform tokenization,stemming,trigram,bigram and Lematization and named entity recognition etc,. on the data that scraped in the earlier task.
 ![](https://github.com/karishma78/python/blob/master/icp7/Screenshot%20(149).png)
 ![](https://github.com/karishma78/python/blob/master/icp7/Screenshot%20(150).png)
 ![](https://github.com/karishma78/python/blob/master/icp7/Screenshot%20(151).png)
