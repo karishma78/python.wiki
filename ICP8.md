@@ -22,4 +22,4 @@ In this ICP we are going to learn basics of deep learning,deep learning is how m
 ## **CONCLUSION:**
 * In this icp i learned how to feed data to the model and how to train it and also, how normalization improves the accuracy and how the cahnging in training data inproves the accuracy of the testing of model.
 
-##**Youtube link:**
+**Youtube link:**
