@@ -20,3 +20,5 @@ after that we will add more dense layers to the dataset and will check the accur
 
 ## **CONCLUSION:**
 so in this we have learned how the accuarcy and loss of the training data to test data changes based on the hidden layers and scaling.
+
+## **YOUTUBE VIDEO LINK**:http://youtu.be/jqPgmVOYofQ?hd=1
