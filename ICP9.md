@@ -12,7 +12,7 @@ in this icp we are going to see how the scaling of the images change the accurac
 after that we will add more dense layers to the dataset and will check the accuracy and loss. you can see the code and images below,
 ![](https://github.com/karishma78/python/blob/master/ICP9/Screenshot%20(160).png)
 ![](https://github.com/karishma78/python/blob/master/ICP9/Screenshot%20(161).png)
-https://github.com/karishma78/python/blob/master/ICP9/Screenshot%20(162).png
+![](https://github.com/karishma78/python/blob/master/ICP9/Screenshot%20(162).png)
 * later we will remove the scaling and plot the train and test data and check the accuracy and loss. you can see the accuracy changes in the below images.
 ![](https://github.com/karishma78/python/blob/master/ICP9/Screenshot%20(163).png)
 ![](https://github.com/karishma78/python/blob/master/ICP9/Screenshot%20(164).png)
