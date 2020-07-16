@@ -1,9 +1,9 @@
 ## **ICP10:**
 
-## **OBJECTIVE;**
+## **OBJECTIVE:**
 1.In the code provided,there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run
 ## **IMPLEMENATION:**
-1)
+
 The three mistakes that are given in the code are:
 
 i)Input dimensions or input_dim is not given the input dimension should be equal to the number of columns of the train dataset after performing train test split, which is 2000.
@@ -33,6 +33,8 @@ Bonus Question1
 
 Bonus Question2 : Predicting the fourth sample
 
-## **CONCLUSION:**  with ICP we learned the use of embedded layer and how it helps predicting the results with more accuracy and less loss.
+## **CONCLUSION:**  
+
+with ICP we learned the use of embedded layer and how it helps predicting the results with more accuracy and less loss.
 
 ## **Video Link:**
