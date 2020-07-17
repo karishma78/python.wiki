@@ -38,4 +38,4 @@ Bonus Question2 : Predicting the fourth sample
 
 with ICP we learned the use of embedded layer and how it helps predicting the results with more accuracy and less loss.
 
-## **Video Link:**
+## **Video Link:**http://youtu.be/BwyO1SM7SIc?hd=1
