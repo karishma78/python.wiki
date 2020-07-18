@@ -76,5 +76,5 @@ iv)Plot graph for both loss and accuracy
 
 
 
-## *BONUS QUESTION:*
+## **Video link:**
 
