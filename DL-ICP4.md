@@ -18,22 +18,24 @@ Github
 ## **IMPLEMENTATION:**
 
 i) Import required libraries keras, cifar10, numpy.
-https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(177).png
-ii)Read the cifar10 data.
-https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(178).png
-iii) Now Split the data into train and test.
-https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(179).png
-https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(180).png
-iv)Change into float type and dividing it by 255 to normalize the data.
+![](https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(177).png)
 
+ii)Read the cifar10 data.
+![](https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(178).png)
+
+iii) Now Split the data into train and test.
+
+iv)Change into float type and dividing it by 255 to normalize the data.
+![](https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(179).png)
+![](https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(180).png)
 v)Change the categorical data to numerical data.
 
 vi)Initialize the deep learning sequential model.
-
+![](https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(181).png)
+![](https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(182).png)
+![](https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(183).png)
 vii)Add below layers to the existing model
-https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(181).png
-https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(182).png
-https://github.com/karishma78/python/blob/master/dl%20icp4/Screenshot%20(183).png
+
 
 Add Conv2D layer is activation: Relu output-shape 64 feature maps with a size of 3×3
 
