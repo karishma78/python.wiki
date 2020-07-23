@@ -114,5 +114,5 @@ iv)For loss, take loss and loss values using the history object from given code 
 
 v)Plot graph for both loss and accuracy.
 
-**YouTube Link:**http://youtu.be/gL8_AGN4KpY?hd=1
+**YouTube Link:** http://youtu.be/gL8_AGN4KpY?hd=1
 
