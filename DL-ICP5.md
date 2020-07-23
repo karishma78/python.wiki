@@ -60,7 +60,7 @@ i)Called the model Fit on the train data to calculate accuracy and loss values.
 
 ![](https://github.com/karishma78/python/blob/master/dl%20icp5/Screenshot%20(184).png)
 ![](https://github.com/karishma78/python/blob/master/dl%20icp5/Screenshot%20(185).png)
-![](https://github.com/karishma78/python/blob/master/dl%20icp5/Screenshot%20(186).png)
+
 
 ## **QUESTION 2:**
 
@@ -98,6 +98,7 @@ vii)Initialized model and compiled.
 
 viii)Found the accuracy and loss.
 ![](https://github.com/karishma78/python/blob/master/dl%20icp5/Screenshot%20(187).png)
+![](https://github.com/karishma78/python/blob/master/dl%20icp5/Screenshot%20(186).png)
 
 ## **Bonus Question:**
 
