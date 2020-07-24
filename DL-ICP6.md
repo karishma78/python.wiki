@@ -19,6 +19,8 @@ An autoencoder is a type of artificial neural network used to learn efficient da
 * after that we should define the noise margin and calculate the loss and accuracy.
 *  now, after printing the images after adding the hidden layers and using the autoencoder model,now calculate the loss and accuracy and plot the accuarcy and loss by using mat plotlib.
 
-## **CONCLUSION:** we learned how to perform auto encoding on the images and remove the noise form the data that given.
+## **CONCLUSION:** 
+
+we learned how to perform auto encoding on the images and remove the noise form the data that given.
 
 ## **YOUTUBE LINK:**
