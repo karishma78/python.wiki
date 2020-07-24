@@ -28,4 +28,5 @@ An autoencoder is a type of artificial neural network used to learn efficient da
 
 we learned how to perform auto encoding on the images and remove the noise form the data that given.
 
-## **YOUTUBE LINK:**
+## **YOUTUBE LINK:**  
+http://youtu.be/qr3jm5NdaFA?hd=1
